@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Buyzen (SmartShop) — Shop Smart. Save More. Full-stack e-commerce storefront with Supabase Auth, Wishlist, Bag, Checkout, Payments & Order Tracking.">
+  <title>Buyzen — Shop Smart. Save More.</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="src/styles/styles.css">
+</head>
+<body>
+  <div class="announcement">
+    ✨ Smart finds, better prices <span>·</span> Free delivery on orders over ₹1,499 <span>·</span> Use code <b>BUYZEN10</b> for 10% off
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#home" data-nav="home" aria-label="Buyzen home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40">
+          <path d="M7 9h4l4 18h17l4-13H13"/>
+          <circle cx="18" cy="33" r="2"/>
+          <circle cx="30" cy="33" r="2"/>
+          <path d="m22 17 4-4 4 4m-4-4v8"/>
+        </svg>
+      </span>
+      <span>
+        <b>buyzen</b>
+        <small>Shop Smart. Save More.</small>
+      </span>
+    </a>
+
+    <form class="search" id="searchForm">
+      <svg viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.8"/>
+        <path d="m16 16 5 5"/>
+      </svg>
+      <input id="searchInput" placeholder="Search for products, brands and more..." aria-label="Search products">
+      <button type="submit" aria-label="Search">Search</button>
+    </form>
+
+    <nav class="head-actions">
+      <button type="button" class="icon-action" data-view="account" aria-label="Account">
+        <span id="accountIcon">♙</span>
+        <small id="accountLabel">Sign in</small>
+      </button>
+      <button type="button" class="icon-action" data-view="wishlist" aria-label="Wishlist">
+        <span>♡</span>
+        <small>Wishlist</small>
+        <i id="wishCount">0</i>
+      </button>
+      <button type="button" class="icon-action" data-view="cart" aria-label="Shopping Bag">
+        <span>🛍</span>
+        <small>Bag</small>
+        <i id="cartCount">0</i>
+      </button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </nav>
+  </header>
+
+  <nav class="category-nav" id="categoryNav">
+    <button type="button" class="active" data-category="All">All products</button>
+    <button type="button" data-category="Electronics">Electronics</button>
+    <button type="button" data-category="Fashion">Fashion</button>
+    <button type="button" data-category="Shoes">Shoes</button>
+    <button type="button" data-category="Home">Home & living</button>
+    <button type="button" data-category="Watches">Watches</button>
+    <button type="button" data-category="Beauty">Beauty</button>
+    <button type="button" data-category="Groceries">Groceries</button>
+    <button type="button" data-nav="account" class="nav-pill-link">My Orders</button>
+    <button type="button" data-view="admin" class="admin-link">Admin demo ↗</button>
+  </nav>
+
+  <main id="main">
+    <div id="storefrontSections">
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="spark">✦</span> YOUR SMARTER WAY TO SHOP</span>
+          <h1>Good finds.<br><em>Great feeling.</em></h1>
+          <p>Everyday picks from the brands you love, all in one happy place — with seamless checkout and order tracking.</p>
+          <div class="hero-buttons">
+            <button type="button" class="btn-primary" id="shopNow">Explore the picks <span>→</span></button>
+            <button type="button" class="outline-btn hero-wish-btn" data-nav="wishlist">Saved Wishlist ♡</button>
+          </div>
+          <div class="hero-stats">
+            <div><b>7</b><small>happy categories</small></div>
+            <div><b>156+</b><small>curated products</small></div>
+            <div><b>Supabase</b><small>auth &amp; orders</small></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-sun">✦</div>
+          <div class="hero-bag">
+            <div class="bag-handle"></div>
+            <div class="bag-face"><b>bz</b><small>GOOD STUFF INSIDE</small></div>
+          </div>
+          <div class="float-card card-sale"><span>✧</span><b>little treats</b><small>for every day</small></div>
+          <div class="float-card card-rating"><span>★★★★★</span><b>Lovely picks</b><small>made for you</small></div>
+          <div class="hero-flower">✿</div>
+          <div class="hero-squiggle">〰</div>
+        </div>
+      </section>
+
+      <section class="trust-row">
+        <div>♡ <span>Thoughtful picks, everyday</span></div>
+        <div>✦ <span>Brands you'll love</span></div>
+        <div>↗ <span>Instant demo UPI &amp; Card pay</span></div>
+        <div>☼ <span>Supabase Auth &amp; Order History</span></div>
+      </section>
+
+      <section class="market-strip">
+        <div class="market-icon">✦</div>
+        <div class="market-title">
+          <span>THE BUYZEN DEAL DROP</span>
+          <b>Good brands. Better little prices.</b>
+        </div>
+        <div class="market-offer">
+          <strong>CODE: BUYZEN10</strong>
+          <small>10% off at checkout</small>
+        </div>
+        <div class="market-offer">
+          <strong>FREE DELIVERY</strong>
+          <small>on orders above ₹1,499</small>
+        </div>
+      </section>
+
+      <section class="categories-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+            <h2>Find your happy place</h2>
+          </div>
+          <button type="button" class="text-link" data-category="All">See all categories <span>→</span></button>
+        </div>
+        <div class="category-cards" id="categoryCards"></div>
+      </section>
+
+      <section class="products-section" id="products">
+        <div class="section-heading product-heading">
+          <div>
+            <span class="eyebrow">GOOD THINGS, PICKED FOR YOU</span>
+            <h2 id="productTitle">The feel-good edit <span class="heading-spark">✳</span></h2>
+            <p class="section-subtitle">Lovely things for your everyday, all in one spot. <span id="resultCount" class="result-count"></span></p>
+          </div>
+          <div class="product-tools">
+            <label class="filter-label">
+              <span>Sort by</span>
+              <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="rating">Top rated</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button type="button" class="chip active" data-filter="all">All picks</button>
+          <button type="button" class="chip" data-filter="new">New arrivals ✨</button>
+          <button type="button" class="chip" data-filter="deal">Good deals ♡</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="newsletter">
+        <div class="newsletter-icon">✉</div>
+        <div>
+          <span class="eyebrow">A NOTE FROM BUYZEN</span>
+          <h2>Good things, straight to your inbox.</h2>
+          <p>New finds, little surprises and deals worth opening.</p>
+        </div>
+        <form id="newsletterForm">
+          <input type="email" required placeholder="Your email address" aria-label="Email address">
+          <button type="submit" class="btn-primary">Count me in →</button>
+        </form>
+        <small class="newsletter-note">Just the good stuff. Unsubscribe whenever.</small>
+      </section>
+
+      <section class="bottom-perks">
+        <div><span>♡</span><b>Made for your everyday</b><small>Thoughtful picks, all in one place</small></div>
+        <div><span>✧</span><b>Little joys, better value</b><small>Find a deal you’ll feel good about</small></div>
+        <div><span>☼</span><b>Shopping made easy</b><small>End-to-end auth, checkout &amp; tracking</small></div>
+      </section>
+    </div>
+
+    <section id="checkoutView" hidden></section>
+    <section id="thankYouView" hidden></section>
+    <section id="accountView" hidden></section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home" data-nav="home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40">
+          <path d="M7 9h4l4 18h17l4-13H13"/>
+          <circle cx="18" cy="33" r="2"/>
+          <circle cx="30" cy="33" r="2"/>
+          <path d="m22 17 4-4 4 4m-4-4v8"/>
+        </svg>
+      </span>
+      <span>
+        <b>buyzen</b>
+        <small>Shop Smart. Save More.</small>
+      </span>
+    </a>
+    <p>A little smarter. A lot more joyful. © 2026 Buyzen · SmartShop Full-Stack Demo.</p>
+    <div>
+      <a href="#catalog" data-nav="catalog">Shop</a>
+      <a href="#wishlist" data-nav="wishlist">Wishlist</a>
+      <a href="#checkout" data-nav="checkout">Checkout</a>
+      <a href="#account" data-nav="account">Orders</a>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <span class="eyebrow" id="drawerEyebrow">YOUR BAG</span>
+        <h2 id="drawerTitle">A few good things</h2>
+      </div>
+      <button type="button" id="closeDrawer" class="close-btn" aria-label="Close">×</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+    <div id="drawerFooter" class="drawer-footer"></div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

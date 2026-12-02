@@ -1,0 +1,22 @@
+{
+  "name": "buyzen-ecommerce",
+  "version": "1.0.0",
+  "description": "Buyzen (SmartShop) — Full-stack demo e-commerce web application with Supabase Auth & Postgres, modular SPA routing, cart, wishlist, multi-step checkout, simulated payments, order history, and admin dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ecommerce",
+    "smartshop",
+    "buyzen",
+    "supabase",
+    "vercel",
+    "vanilla-js"
+  ],
+  "license": "MIT"
+}
