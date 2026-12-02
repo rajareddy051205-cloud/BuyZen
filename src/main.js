@@ -57,6 +57,7 @@ function bindGlobalEvents() {
 
     if (target.dataset.nav) {
       e.preventDefault();
+      $('#categoryNav')?.classList.remove('open');
       navigate(target.dataset.nav);
       return;
     }

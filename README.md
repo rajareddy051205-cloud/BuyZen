@@ -26,6 +26,9 @@ A full-stack, responsive e-commerce shopping platform built with modular ES6+ Ja
 - **Customer Account & Admin Back-Office Demo**
   - `#account` dashboard showing profile details, saved default address, and full order history (`GET /api/orders`).
   - **Admin Demo** modal (`#admin`) with live catalog metrics, product Create/Edit/Delete (`POST`/`PUT`/`DELETE /api/products`), and order status updates.
+- **Responsive Across All Devices (`320px` to `1440px+`)**
+  - Adaptive breakpoints for compact phones (`<=380px`), standard mobile (`<=640px`), phablets (`<=860px`), tablets (`<=1024px`), laptops (`<=1240px`), and wide desktops.
+  - Two-row mobile header with full-width search bar, swipeable category cards, touch-friendly `40px+` controls, `16px` mobile form inputs (preventing iOS auto-zoom), and mobile bottom-sheet modals.
 
 ---
 
